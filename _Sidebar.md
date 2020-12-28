@@ -7,9 +7,9 @@
   - [DB schema](https://github.com/codestates/weSeason-server/wiki/Schema-%F0%9F%A5%9A)
 
   - [Wireframe](https://github.com/codestates/weSeason-server/wiki/figma-link)
-
+  - [UI Design](https://github.com/codestates/weSeason-server/wiki/UI)
   - [API](https://github.com/codestates/weSeason-server/wiki/server-workflow%F0%9F%A4%A4)
   - [FlowChart](https://github.com/codestates/weSeason-server/wiki/client-workflow%F0%9F%A4%A4)
   - [Prototype(추후공개)]()
-  - [UI Design](https://github.com/codestates/weSeason-server/wiki/UI)
+
   - [Final App View(추후공개)]()
